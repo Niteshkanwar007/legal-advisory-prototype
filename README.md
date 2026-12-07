@@ -1,26 +1,33 @@
 # Meridian Legal Advisory Concept
 
-A premium, responsive legal advisory website prototype built as a static experience for client review.
+A responsive legal advisory website prototype focused on contract law, commercial agreements and consultation requests.
 
-## Preview features
+## Design direction
 
-- Editorial legal-sector visual direction with restrained glass navigation and enquiry panel
-- Responsive navigation and layouts for desktop and mobile
-- Illustrative practice areas and a clear advisory process
-- Interactive FAQ accordion
-- Consultation enquiry form with client-side validation and a prototype-only confirmation state
+The interface uses Flat Design 2.0: clear typography, high-contrast solid surfaces, crisp borders, restrained shadows and a limited navy, ivory and warm gold palette. Glassmorphism and decorative blur effects are intentionally excluded.
 
-## Important prototype notes
+## Prototype features
 
-- **Meridian Legal** is a concept identity and should be replaced with the client's approved name, logo and brand assets.
-- Practice areas and all copy are illustrative. Confirm the actual services, jurisdiction, regulatory position, contact details, credentials and office information before launch.
-- No testimonials, awards, case outcomes, lawyer profiles or performance claims have been invented.
-- The enquiry form is a front-end demonstration only. It does not transmit or store information. A production form requires an approved backend, privacy notice, secure handling and consent arrangements.
-- This website is not legal advice and does not establish a solicitor-client relationship.
+- Sticky navigation with a persistent consultation call to action
+- Large, readable editorial typography and responsive layouts
+- Contract review, drafting, commercial terms, negotiation, disputes and ongoing advisory service cards
+- A three-step explanation of the consultation process
+- Expandable FAQs
+- Short consultation request flow with date and preferred time of day
+- Keyboard-accessible navigation, visible focus states and reduced-motion support
+
+## Important launch notes
+
+- **Meridian Legal** is a concept identity. Replace it with the client's approved business name, logo and brand assets.
+- The hero photograph is representative stock imagery. Replace it with authentic photographs supplied or approved by the firm before production. Do not present stock subjects as the firm's legal team.
+- Practice areas and copy are illustrative. Confirm the actual services, client groups, jurisdiction, professional authorisations, credentials, office details and contact information before launch.
+- No client testimonials, awards, case outcomes, lawyer profiles or years-of-experience claims have been invented.
+- The consultation form is a front-end demonstration only. It does not send or store personal information and does not reserve an appointment. A production flow needs an approved scheduling integration, privacy information and secure handling arrangements.
+- The site is not legal advice and does not establish a lawyer-client relationship.
 
 ## Run locally
 
-No build step or package installation is required. Open `index.html` in a browser or serve the repository root with any static file server.
+No package installation or build step is required. Open `index.html` in a browser or serve the repository root with a static file server.
 
 ## Deployment
 
