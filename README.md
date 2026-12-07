@@ -6,15 +6,22 @@ A responsive legal advisory website prototype focused on contract law, commercia
 
 The interface uses Flat Design 2.0: clear typography, high-contrast solid surfaces, crisp borders, restrained shadows and a limited navy, ivory and warm gold palette. Glassmorphism and decorative blur effects are intentionally excluded.
 
+## Interaction and responsive behaviour
+
+- Sticky navigation with a persistent consultation action on desktop and mobile
+- Responsive layouts for wide desktops, laptops, tablets and narrow phones
+- Subtle section reveals as content enters the viewport
+- Restrained service-card, button, image, FAQ and process-step transitions
+- SVG favicon for browser tabs
+- Reduced-motion preference support
+- Visible keyboard focus states and accessible navigation labels
+
 ## Prototype features
 
-- Sticky navigation with a persistent consultation call to action
-- Large, readable editorial typography and responsive layouts
 - Contract review, drafting, commercial terms, negotiation, disputes and ongoing advisory service cards
 - A three-step explanation of the consultation process
 - Expandable FAQs
 - Short consultation request flow with date and preferred time of day
-- Keyboard-accessible navigation, visible focus states and reduced-motion support
 
 ## Important launch notes
 
